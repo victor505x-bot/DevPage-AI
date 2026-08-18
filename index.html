@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Gerador de landing pages com inteligência artificial. Descreva seu negócio e gere uma página profissional.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://js.puter.com/v2/"></script>
+
+    <title>DevPage AI | Gerador de Landing Pages</title>
+</head>
+
+<body>
+
+    <header class="topo">
+
+        <div class="logo">
+            <span>⚡</span>
+            DevPage AI
+        </div>
+
+        <span class="status">
+            <span class="status-ponto"></span>
+            IA Online
+        </span>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="badge">
+                ✨ Powered by Artificial Intelligence
+            </div>
+
+            <p class="titulo">
+                ⚡ Gerador com Inteligência Artificial
+            </p>
+
+            <h1>
+                Crie sua página
+                <br>
+                <span>com um prompt</span>
+            </h1>
+
+            <p class="subtitulo">
+                Descreva seu negócio e deixe a inteligência artificial
+                criar uma landing page profissional para você.
+            </p>
+
+        </section>
+
+
+        <section class="gerador">
+
+            <div class="entrada-header">
+
+                <div>
+                    <h2>Descreva seu negócio</h2>
+
+                    <p>
+                        Quanto mais detalhes você fornecer, melhor será o resultado.
+                    </p>
+                </div>
+
+                <span class="contador">
+                    <span class="contador-atual">0</span>/1000
+                </span>
+
+            </div>
+
+
+            <textarea
+                class="texto-pagina"
+                maxlength="1000"
+                placeholder="Ex: Crie uma página para uma barbearia moderna chamada Black Barber. Oferecemos cortes masculinos, barba e sobrancelha. Nosso público são homens que procuram um atendimento premium..."
+            ></textarea>
+
+
+            <div class="exemplos">
+
+                <span>Experimente:</span>
+
+                <button class="exemplo" data-texto="Uma pizzaria artesanal chamada Boca Cheia, com pizzas feitas com ingredientes frescos, entrega rápida e promoções especiais.">
+                    🍕 Pizzaria
+                </button>
+
+                <button class="exemplo" data-texto="Uma barbearia moderna chamada Black Barber, especializada em cortes masculinos, barba e atendimento premium.">
+                    💈 Barbearia
+                </button>
+
+                <button class="exemplo" data-texto="Uma academia moderna chamada Power Fit, com musculação, aulas coletivas, personal trainer e planos mensais.">
+                    🏋️ Academia
+                </button>
+
+                <button class="exemplo" data-texto="Uma cafeteria aconchegante chamada Café Central, com cafés especiais, bolos artesanais e ambiente perfeito para trabalhar.">
+                    ☕ Cafeteria
+                </button>
+
+            </div>
+
+
+            <div class="acoes">
+
+                <button class="limpar" onclick="limpar()">
+                    Limpar
+                </button>
+
+                <button class="gerar" onclick="gerarcodigo()">
+                    <span class="icone-gerar">⚡</span>
+                    <span class="texto-botao">Gerar página</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="resultado">
+
+            <div class="resultado-header">
+
+                <div>
+
+                    <h2>
+                        Resultado
+                    </h2>
+
+                    <p>
+                        Código gerado pela inteligência artificial.
+                    </p>
+
+                </div>
+
+                <button class="copiar" onclick="copiarCodigo()">
+                    📋 Copiar código
+                </button>
+
+            </div>
+
+
+            <div class="resultado-conteudo">
+
+
+                <div class="codigo-container">
+
+                    <div class="janela-topo">
+
+                        <div class="bolinhas">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <span>index.html</span>
+
+                    </div>
+
+                    <pre class="bloco-codigo">Seu código aparecerá aqui...</pre>
+
+                </div>
+
+
+                <div class="preview-container">
+
+                    <div class="preview-topo">
+
+                        <span>🌐 Preview</span>
+
+                        <span class="preview-status">
+                            Live Preview
+                        </span>
+
+                    </div>
+
+                    <iframe
+                        class="bloco-site"
+                        title="Visualização da página gerada">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Desenvolvido com ❤️ usando HTML, CSS, JavaScript e IA.
+        </p>
+
+        <span>
+            © 2026 DevPage AI
+        </span>
+
+    </footer>
+
+
+    <div class="toast">
+        Código copiado!
+    </div>
+
+
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>
